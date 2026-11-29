@@ -1,54 +1,36 @@
 # Hacktoberfest Friendly
 
-**English** | [Français](README.fr.md) | [Español](README.es.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md) | [Русский](README.ru.md)
+**English** | [Francais](README.fr.md) | [Espanol](README.es.md) | [Chinese](README.zh-CN.md) | [Japanese](README.ja.md) | [Russian](README.ru.md)
 
-Hacktoberfest-friendly — your PR merged automatically in minutes
+A repo that welcomes Hacktoberfest contributions - with real tasks, real review, and fast merges for quality work. Not a spam farm, and proud of it.
 
-## 🎃 Hacktoberfest-friendly
+## The deal
 
-Need PRs for Hacktoberfest? This repo auto-merges your contribution in minutes.
+You bring a genuine improvement, we bring a maintainer who actually reviews quickly. PRs that meet the bar below are typically merged within 48 hours during October.
 
-## 🪜 Get your PR merged
+## Real tasks available
 
-1. Fork this repo
-2. Add your name to [`contributors.md`](contributors.md):
-   ```markdown
-   - [@your-username](https://github.com/your-username)
-   ```
-3. Open a PR → auto-merged ✅
+Check the issues tab for current tasks - each is scoped, described, and tagged by difficulty. Typical examples:
 
-## ✅ Why it counts
+- improving documentation clarity in a specific section
+- adding a missing example to a reference file
+- fixing a verified broken link or outdated fact
+- small quality-of-life scripts for contributors
 
-- Public repo + merged PR = a valid Hacktoberfest contribution (check the official rules for quality requirements)
-- Trivial PRs can be flagged as spam by Hacktoberfest — make your line a *little* meaningful: tell us your country, your stack, your favorite OS. Takes 5 extra seconds.
+Tasks are sized for 30 minutes to 2 hours. If a task looks bigger, say so in the issue before starting - we will split it.
 
-## ⚠️ A word on quality
+## The quality bar (read this first)
 
-Hacktoberfest reviewers disqualify spam repos. Keep your contribution clean, and this repo stays valid for everyone.
+A valid PR here:
 
-## 📋 Accepted PR types (instant merge)
+1. **solves the task it references** - link the issue with `Closes #N`
+2. **is real work** - whitespace-only, spam-file, or copy-paste-without-understanding PRs are closed and labeled `invalid`, which counts against you in Hacktoberfest. We do this to protect you and the event.
+3. **passes a human read** - if you cannot explain your own diff in one sentence, it is not ready
 
-| Type | File to edit | Notes |
-|---|---|---|
-| Add your name | `contributors.md` | Any format |
-| Fix a typo | any `.md` | Real fixes only |
-| Add a resource | `resources.md` | Must be free/relevant |
-| Translate | `i18n/` | New language files welcome |
+## Why we run it this way
 
-## 🚫 What gets rejected
+Every October, maintainers drown in spam PRs and first-time contributors get burned by hostile responses. Both sides lose. The fix is honest scoping: tasks that are real but small, and review that is fast but genuine. You get a legitimate contribution you can be proud of; the project gets actual improvements; nobody games anything.
 
-- Empty/whitespace-only changes
-- Spam links or self-promo off-topic
-- Deleting others' names
-- Machine-generated filler PRs
+## Outside October
 
-## 🏅 After your PR
-
-Your PR counts toward Hacktoberfest within ~7 days (review period). Check your status at [hacktoberfest.com](https://hacktoberfest.com). Four accepted PRs = completion.
-
----
-Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Wiretap](https://github.com/aixisstudio/Wiretap), the open-source application firewall.
-
-## License
-
-MIT
+Same rules, same welcome - the hacktoberfest label is seasonal, but good first contributions are needed all year.
