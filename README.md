@@ -6,7 +6,11 @@ A repo that welcomes Hacktoberfest contributions - with real tasks, real review,
 
 ## The deal
 
-You bring a genuine improvement, we bring a maintainer who actually reviews quickly. PRs that meet the bar below are typically merged within 48 hours during October.
+You bring a genuine improvement, we bring a maintainer who actually reviews. A contributors-only PR is merged automatically; real-task PRs get a human review.
+
+## The fastest path
+
+Add your handle to [`contributors.md`](contributors.md) with a PR that changes **only that file**: it is merged automatically within a minute. Everything else below is reviewed by a human.
 
 ## Real tasks available
 
